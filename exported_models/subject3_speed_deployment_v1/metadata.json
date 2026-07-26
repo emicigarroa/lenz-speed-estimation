@@ -1,0 +1,372 @@
+{
+  "accepted_fs_range_hz": [
+    190.0,
+    210.0
+  ],
+  "approved_trim_policy": "Only manually approved steady-state boundaries with trim_method=manual_review_of_auto_proposal and trim_review_status=approved.",
+  "axis_mapping": {
+    "gyro_x": "pitch/nodding rate, rotation about left/right axis",
+    "gyro_y": "roll/side-tilt rate, rotation about forward axis",
+    "gyro_z": "yaw/turning rate, rotation about vertical axis",
+    "x": "left/right across the face",
+    "y": "forward/backward, direction of travel",
+    "z": "up/down vertical"
+  },
+  "canonical_input_columns": [
+    "ax_g",
+    "ay_g",
+    "az_g",
+    "gx_dps",
+    "gy_dps",
+    "gz_dps"
+  ],
+  "created_at": "2026-07-26T21:51:59.947940+00:00",
+  "diagnostic_metrics": {
+    "grouped_by_recording_internal_diagnostic": {
+      "MAE": 0.4903341401759477,
+      "R2": 0.9095814452445636,
+      "RMSE": 0.5335794863491158,
+      "bias_mph": 0.1074657561109664,
+      "independent_validation": false
+    },
+    "leave_one_speed_out_internal_diagnostic": {
+      "MAE": 0.4268827410264125,
+      "R2": 0.9287317058177684,
+      "RMSE": 0.4737165155319177,
+      "bias_mph": 0.0723595884680469,
+      "independent_validation": false
+    },
+    "training_fit": {
+      "MAE": 0.0930640203052772,
+      "R2": 0.9930837549884298,
+      "RMSE": 0.1475725320970373,
+      "bias_mph": -0.0001907751626404,
+      "independent_validation": false
+    }
+  },
+  "estimator_params": {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "random_state": 42
+  },
+  "estimator_type": "RandomForestRegressor",
+  "feature_names": [
+    "Cadence_spm",
+    "RMS_Z",
+    "PeakToPeak_Z",
+    "Gyro_RMS_X",
+    "Gyro_RMS_Y",
+    "Gyro_RMS_Z",
+    "Accel_Mag_RMS",
+    "Dynamic_Accel_Mag_RMS",
+    "Accel_Mag_P95_P05",
+    "Accel_Mag_Jerk_RMS",
+    "Accel_HighFreq_Energy_Ratio",
+    "Gyro_Mag_RMS",
+    "GyroY_PeakToPeak",
+    "Accel_Anisotropy",
+    "Vertical_Peak_Sharpness",
+    "Impact_Impulse",
+    "Peak_Symmetry",
+    "Impact_Crest_Factor",
+    "Impact_Local_Kurtosis"
+  ],
+  "fs_hz": 200.0,
+  "golden_fixtures": {
+    "high_speed": {
+      "actual_speed_mph": 8.0,
+      "feature_max_abs_diff": 0.0,
+      "prediction_mph": 7.831256045483546,
+      "recording_id": "s3_day2_8mph",
+      "serialization_prediction_abs_diff": 0.0,
+      "window_index": 62
+    },
+    "low_speed": {
+      "actual_speed_mph": 2.0,
+      "feature_max_abs_diff": 0.0,
+      "prediction_mph": 2.0025,
+      "recording_id": "s3_day2_2mph",
+      "serialization_prediction_abs_diff": 0.0,
+      "window_index": 31
+    },
+    "mid_speed": {
+      "actual_speed_mph": 5.0,
+      "feature_max_abs_diff": 0.0,
+      "prediction_mph": 5.032939662481881,
+      "recording_id": "s3_day2_5mph",
+      "serialization_prediction_abs_diff": 0.0,
+      "window_index": 60
+    }
+  },
+  "input_units": {
+    "ax_g": "g",
+    "ay_g": "g",
+    "az_g": "g",
+    "gx_dps": "degrees_per_second",
+    "gy_dps": "degrees_per_second",
+    "gz_dps": "degrees_per_second"
+  },
+  "joblib_version": "1.5.3",
+  "maximum_internal_gap_sec": 0.05,
+  "ml_commit_hash": "92036ca",
+  "model_file_sha256": "7af286177faa2a3c331f304a94e004578086870cd079d817af8211006eefb43a",
+  "model_identity": "Subject 3 calibrated deployment model",
+  "model_role": "deployment",
+  "model_sha256": "7af286177faa2a3c331f304a94e004578086870cd079d817af8211006eefb43a",
+  "model_version": "subject3_speed_deployment_v1",
+  "nominal_fs_hz": 200.0,
+  "numpy_version": "2.5.0",
+  "output_unit": "mph",
+  "overlapping_windows_are_independent": false,
+  "python_version": "3.13.12",
+  "random_window_split_used": false,
+  "research_runtime_feature_max_abs_diff": 0.0,
+  "scikit_learn_version": "1.9.0",
+  "scipy_version": "1.18.0",
+  "step_sec": 2.5,
+  "subject_scope": "Subject 3 only",
+  "training_conditions": [
+    "normal"
+  ],
+  "training_recording_count": 13,
+  "training_recording_ids": [
+    "s3_day2_2mph",
+    "s3_day2_2p5mph",
+    "s3_day2_3mph",
+    "s3_day2_3p5mph",
+    "s3_day2_4mph",
+    "s3_day2_4p5mph",
+    "s3_day2_5mph",
+    "s3_day2_5p5mph",
+    "s3_day2_6mph",
+    "s3_day2_6p5mph",
+    "s3_day2_7mph",
+    "s3_day2_7p5mph",
+    "s3_day2_8mph"
+  ],
+  "training_recordings": [
+    {
+      "approved_trim_end_sec": 5.08,
+      "approved_trim_start_sec": 26.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_2mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_2min_2.0mph.csv",
+      "session": "day2",
+      "speed_mph": 2.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 62
+    },
+    {
+      "approved_trim_end_sec": 5.75,
+      "approved_trim_start_sec": 22.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_2p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_2min_2.5mph.csv",
+      "session": "day2",
+      "speed_mph": 2.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 49
+    },
+    {
+      "approved_trim_end_sec": 5.52,
+      "approved_trim_start_sec": 19.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_3mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_2min_3.0mph.csv",
+      "session": "day2",
+      "speed_mph": 3.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 68
+    },
+    {
+      "approved_trim_end_sec": 10.28,
+      "approved_trim_start_sec": 18.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_3p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_2min_3.5mph.csv",
+      "session": "day2",
+      "speed_mph": 3.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 44
+    },
+    {
+      "approved_trim_end_sec": 10.53,
+      "approved_trim_start_sec": 27.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_4mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_2min_4.0mph.csv",
+      "session": "day2",
+      "speed_mph": 4.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 41
+    },
+    {
+      "approved_trim_end_sec": 15.15,
+      "approved_trim_start_sec": 62.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_4p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_4.5mphcsv.csv",
+      "session": "day2",
+      "speed_mph": 4.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 112
+    },
+    {
+      "approved_trim_end_sec": 16.6,
+      "approved_trim_start_sec": 25.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_5.0mph.csv",
+      "session": "day2",
+      "speed_mph": 5.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 121
+    },
+    {
+      "approved_trim_end_sec": 5.27,
+      "approved_trim_start_sec": 32.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_5p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_5.5mph.csv",
+      "session": "day2",
+      "speed_mph": 5.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 75
+    },
+    {
+      "approved_trim_end_sec": 14.24,
+      "approved_trim_start_sec": 44.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_6mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_6.0mph.csv",
+      "session": "day2",
+      "speed_mph": 6.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 119
+    },
+    {
+      "approved_trim_end_sec": 18.49,
+      "approved_trim_start_sec": 28.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_6p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_6.5mph.csv",
+      "session": "day2",
+      "speed_mph": 6.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 124
+    },
+    {
+      "approved_trim_end_sec": 17.04,
+      "approved_trim_start_sec": 5.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_7mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_7.0mph.csv",
+      "session": "day2",
+      "speed_mph": 7.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 122
+    },
+    {
+      "approved_trim_end_sec": 18.4,
+      "approved_trim_start_sec": 43.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_7p5mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_7.5mph.csv",
+      "session": "day2",
+      "speed_mph": 7.5,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 124
+    },
+    {
+      "approved_trim_end_sec": 16.8,
+      "approved_trim_start_sec": 57.0,
+      "condition": "normal",
+      "recording_id": "s3_day2_8mph",
+      "relative_path": "data/raw/subject_3_day2/subject3_emi_day2_5min_8.0mph.csv",
+      "session": "day2",
+      "speed_mph": 8.0,
+      "trim_method": "manual_review_of_auto_proposal",
+      "trim_review_status": "approved",
+      "windows": 124
+    }
+  ],
+  "training_speed_distribution": {
+    "2": {
+      "recordings": 1,
+      "windows": 62
+    },
+    "2.5": {
+      "recordings": 1,
+      "windows": 49
+    },
+    "3": {
+      "recordings": 1,
+      "windows": 68
+    },
+    "3.5": {
+      "recordings": 1,
+      "windows": 44
+    },
+    "4": {
+      "recordings": 1,
+      "windows": 41
+    },
+    "4.5": {
+      "recordings": 1,
+      "windows": 112
+    },
+    "5": {
+      "recordings": 1,
+      "windows": 121
+    },
+    "5.5": {
+      "recordings": 1,
+      "windows": 75
+    },
+    "6": {
+      "recordings": 1,
+      "windows": 119
+    },
+    "6.5": {
+      "recordings": 1,
+      "windows": 124
+    },
+    "7": {
+      "recordings": 1,
+      "windows": 122
+    },
+    "7.5": {
+      "recordings": 1,
+      "windows": 124
+    },
+    "8": {
+      "recordings": 1,
+      "windows": 124
+    }
+  },
+  "training_speed_range_mph": [
+    2.0,
+    8.0
+  ],
+  "training_window_count": 1185,
+  "validation_limitations": [
+    "No independent Subject 3 validation dataset exists.",
+    "Training-fit metrics are optimistic.",
+    "Grouped and leave-one-speed-out results are internal diagnostics.",
+    "Live treadmill testing after export is the first external deployment check.",
+    "Fixture windows come from training data and validate parity, not accuracy."
+  ],
+  "window_sec": 5.0
+}

@@ -1,0 +1,10 @@
+{
+  "actual_speed_mph": 5.0,
+  "note": "Training-data parity fixture; validates feature extraction and serialization, not independent accuracy.",
+  "prediction_after_serialization_mph": 5.032939662481881,
+  "prediction_before_serialization_mph": 5.032939662481881,
+  "prediction_mph": 5.032939662481881,
+  "serialization_prediction_abs_diff": 0.0,
+  "source_recording_id": "s3_day2_5mph",
+  "window_index": 60
+}

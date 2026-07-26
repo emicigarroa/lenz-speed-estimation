@@ -1,0 +1,43 @@
+evaluation,scope,speed_mph,recordings,windows,MAE,RMSE,bias_mph,R2,independent_validation,limitation
+training fit,overall,,13,1185,0.09306402030527722,0.14757253209703736,-0.00019077516264040474,0.9930837549884298,False,not an independent validation result
+training fit,by_speed,2.0,1,62,0.0005241935483870856,0.0016497800439901893,0.0005241935483870856,,False,not an independent validation result
+training fit,by_speed,2.5,1,49,0.0013265306122448878,0.005601566836199331,-0.0007142857142857172,,False,not an independent validation result
+training fit,by_speed,3.0,1,68,0.0009558823529411757,0.004372373160976027,0.0003676470588235281,,False,not an independent validation result
+training fit,by_speed,3.5,1,44,0.0007954545454545285,0.00238365647311393,0.00022727272727272242,,False,not an independent validation result
+training fit,by_speed,4.0,1,41,0.0016386656865145306,0.00471501811248115,-0.0010265835737905634,,False,not an independent validation result
+training fit,by_speed,4.5,1,112,0.02821307930167669,0.059018873644619343,0.028176761471213656,,False,not an independent validation result
+training fit,by_speed,5.0,1,121,0.044618704897408316,0.07051095725004188,0.01552650826814621,,False,not an independent validation result
+training fit,by_speed,5.5,1,75,0.1517497737567415,0.214060335780537,0.013318291773013335,,False,not an independent validation result
+training fit,by_speed,6.0,1,119,0.08612577740288675,0.13379603755308633,0.041503106585343445,,False,not an independent validation result
+training fit,by_speed,6.5,1,124,0.14657286884636062,0.1745080723918449,0.0752985890388702,,False,not an independent validation result
+training fit,by_speed,7.0,1,122,0.17937406740426237,0.22413368177825926,-0.07305482853218402,,False,not an independent validation result
+training fit,by_speed,7.5,1,124,0.13176271096174738,0.16904795976654258,0.09529791112142953,,False,not an independent validation result
+training fit,by_speed,8.0,1,124,0.18895162848393282,0.2161840021894531,-0.18895162848393282,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),overall,,13,1185,0.4903341401759477,0.5335794863491158,0.10746575611096644,0.9095814452445635,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,2.0,1,62,1.0275997983870964,1.027637607728707,1.0275997983870964,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,2.5,1,49,0.5309373590746891,0.5315175968603665,0.5309373590746891,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,3.0,1,68,0.29896978316874195,0.31951918332796114,-0.2964684996407588,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,3.5,1,44,0.36294814611450643,0.37125882919324843,0.36294814611450643,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,4.0,1,41,0.46534639179651677,0.46643475348775737,-0.46534639179651677,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,4.5,1,112,0.6251117596646404,0.6324746483033825,0.6251117596646404,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,5.0,1,121,0.48652892561983474,0.48948509799280393,0.32938016528925623,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,5.5,1,75,0.5124124167609903,0.5129496457385723,-0.23279797105956757,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,6.0,1,119,0.4154706688483529,0.4552523089396594,-0.010367694573930886,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,6.5,1,124,0.47157035254163016,0.48169315622573977,0.2866864433053331,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,7.0,1,122,0.4536940493280769,0.5072321839966536,-0.06915963642137218,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,7.5,1,124,0.2684048235251175,0.3146524770172113,0.11839924245803117,,False,not an independent validation result
+internal grouped diagnostic (5-fold by recording),by_speed,8.0,1,124,0.5812735361524047,0.6057891532963365,-0.5812735361524047,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),overall,,13,1185,0.4268827410264125,0.47371651553191774,0.07235958846804698,0.9287317058177683,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,2.0,1,62,0.5020161290322581,0.502018104672884,0.5020161290322581,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,2.5,1,49,0.15081632653061222,0.19695643359558954,-0.09632653061224491,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,3.0,1,68,0.1302570156502968,0.15780770223928067,0.0238606314085267,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,3.5,1,44,0.21857798193541997,0.25001994066147376,0.13414929079185275,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,4.0,1,41,0.4589381907833403,0.46003152437200406,-0.4589381907833403,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,4.5,1,112,0.6378991919672085,0.6470708627770061,0.6378991919672085,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,5.0,1,121,0.47969008264462815,0.4821390976721679,0.32890495867768593,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,5.5,1,75,0.5159440273770047,0.5174088126623644,-0.23374820827570508,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,6.0,1,119,0.3459936030005522,0.4027513389592939,0.07266403492209762,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,6.5,1,124,0.4710194320646391,0.48216364682571583,0.28572034600478496,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,7.0,1,122,0.4421883541511907,0.4921676221122632,-0.05516257744011158,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,7.5,1,124,0.2735350137769301,0.3146308538544571,0.1128756222353822,,False,not an independent validation result
+internal grouped diagnostic (leave-one-speed-out),by_speed,8.0,1,124,0.6001749453494755,0.6363833407315601,-0.6001749453494755,,False,not an independent validation result
